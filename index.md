@@ -6,6 +6,7 @@ This page is automatically updated daily.
 
 ### 2027
 
+- [Energy Price Report: February 2027](2027/02.md)
 - [Energy Price Report: January 2027](2027/01.md)
 
 ### 2026
